@@ -1,90 +1,59 @@
-<!doctype html>
-<html lang="pt-BR">
-
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
-
-<meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link rel="shortcut icon" href="./src/imagens/Cadastro.png" type="image/x-icon">
-
-<link rel="stylesheet" href="./src/css/botao.css">
-
-<link rel="stylesheet" href="./src/css/Estilos.css">
-
-<link rel="stylesheet" href="./src/css/modal.css">
-
-<link rel="stylesheet" href="./src/css/records.css">
-
-<script src="./src/js/interacao.js" defer></script>
-
-<title>Cadastro de Clientes</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Formulário</title>
 </head>
 <body>
-    <header>
-        <h1 class="header-title">Cadastro de Cliente</h1>
 
-        </header>
+        <h2>Formulário de Contato</h2>
+        <p>Preencha os campos abaixo para enviar sua mensagem.</p>
 
-    <head>
+        <form action="/enviar-contato" method="POST">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.1xlsx.full.min.js">
 
-    </script>
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="usuario_nome" required>
 
-    </head>
-        <main>
-            <button type="button" class="button blue mobile" 
-            id="cadastrarCliente">Cadastrar Cliente</button>
-            <table id="tableclient" class="records">
-                <thead>
-                    <tr>
-                        <th>Nome</th>
-                        <th>E-mail</th>
-                        <th>Celular</th>
-                        <th>Telefone</th>
-                        <th>Ação</th>
-                        </tr>
-                        </thead>
-                        <tbody>
-                        </tbody>
-                    </table>
-                    <div class="modal" id="modal">
-                        <div class="modal-content">
-                            <header class="modal=header">
-                                <h2>Novo Cliente</h2>
-                                <span class="modal-close" id="modalclose">
-                                &#10006</span>
-                            </header>
-                            <form id="form" class="modal-form">
-                                <input type="test" id="nome" data-index="new"
-                                class="modal-field" placeholder="Nome"
-                                    required>
-                    <input type="email" id="email" class="modal-field"
-                    placeholder=
-                    "E-mail" required>
-                    <input type="test" id="celular" class="modal-field"
-                    placeholder=
-                    "Telefone" required>
-                    <input type="test" id="cidade" class="modal-field"
-                    placeholder=
-                    "Cidade" required>
-                    </form>
-                    <footer class="modal-footer">
-                        <img width="50px"
-                        height="50px"
-                        class="imagem-cadastro"
-                        src="./src/imagens/Cadastro.png"
-                        alt="Imagem de Cadastro.">
-                    <button id="salvar" class="button green">Salvar</button>
-                                        <button id="cancelar"></button>
-                    </footer>
-                    <button id="exportarClientes" class="button blue">
-                    Exportar Clientes para Excel</button>
-                            </div>
-                        </div>
-                    </main>
-                </body>
-                <html>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="usuario_email" required placeholder="ex: seuemail@dominio.com">
+         
+
+         
+                <label for="telefone">Telefone (Opcional):</label>
+                <input type="tel" id="telefone" name="usuario_telefone" placeholder="(XX) XXXXX-XXXX">
+           
+
+          
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto_contato">
+                    <option value="">-- Selecione um assunto --</option>
+                    <option value="suporte">Suporte Técnico</option>
+                    <option value="vendas">Vendas</option>
+                    <option value="geral">Informações Gerais</option>
+                </select>
+         
+
+       
+                <label for="mensagem">Sua Mensagem:</label>
+                <textarea id="mensagem" name="usuario_mensagem" required></textarea>
+     
+            
+     
+                <label>
+                  <input type="checkbox" id="newsletter" name="receber_newsletter" value="sim">
+                    Desejo receber a newsletter.
+                </label>
+
+         
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+           
+
+        </form>
+
+
+</body>
+</html>
+
+
